@@ -1,0 +1,6 @@
+# it is my tracking file..
+Django==5.2.5
+
+username => naresh
+password => Successyad
+
